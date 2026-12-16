@@ -1786,6 +1786,23 @@
       "published": "2026-12-15"
     },
     {
+      "id": "CN:601777:1225726496",
+      "market": "CN",
+      "code": "601777",
+      "name": "千里科技",
+      "sector": "",
+      "date": "2026-12-15",
+      "title": "重庆千里科技股份有限公司关于控股股东满江红基金存续期届满暨协商延长存续期进展的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726496.PDF",
+      "kind": "",
+      "summary": "",
+      "category": "其他／待核查",
+      "priority": "一般",
+      "review": true,
+      "routine": false,
+      "published": "2026-12-15"
+    },
+    {
       "id": "CN:301269:1225728659",
       "market": "CN",
       "code": "301269",
@@ -13298,6 +13315,51 @@
       "cik": "",
       "org_id": "",
       "official_name": ""
+    },
+    {
+      "market": "CN",
+      "code": "601777",
+      "name": "千里科技",
+      "sector": "",
+      "cik": "",
+      "org_id": "9900016000",
+      "official_name": "千里科技"
+    },
+    {
+      "market": "CN",
+      "code": "688820",
+      "name": "盛合晶微",
+      "sector": "",
+      "cik": "",
+      "org_id": "9900063550",
+      "official_name": "盛合晶微"
+    },
+    {
+      "market": "HK",
+      "code": "03696",
+      "name": "英矽智能",
+      "sector": "",
+      "cik": "",
+      "org_id": "",
+      "official_name": "英矽智能"
+    },
+    {
+      "market": "HK",
+      "code": "02438",
+      "name": "出门问问",
+      "sector": "",
+      "cik": "",
+      "org_id": "",
+      "official_name": "出門問問"
+    },
+    {
+      "market": "HK",
+      "code": "00068",
+      "name": "群核科技",
+      "sector": "",
+      "cik": "",
+      "org_id": "",
+      "official_name": "群核科技"
     }
   ],
   "status": {
@@ -13410,24 +13472,24 @@
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 82
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 3,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 32
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
         "companies": 130
       }
     },
@@ -13436,54 +13498,54 @@
         "state": "ok",
         "count": 2,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 82
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 6,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 32
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 72,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
         "companies": 130
       }
     },
     "2026-12-15": {
       "CN": {
         "state": "ok",
-        "count": 59,
+        "count": 60,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 82
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 7,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
-        "companies": 32
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
+        "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 63,
         "errors": [],
-        "checked": "2026-12-16T14:51:04+08:00",
-        "last_success": "2026-12-16T14:51:04+08:00",
+        "checked": "2026-12-16T15:56:22+08:00",
+        "last_success": "2026-12-16T15:56:22+08:00",
         "companies": 130
       }
     }
   },
-  "updated": "2026-12-16T14:51:04+08:00",
-  "checked": "2026-12-16T14:51:04+08:00"
+  "updated": "2026-12-16T15:56:22+08:00",
+  "checked": "2026-12-16T15:56:22+08:00"
 }
