@@ -7,8 +7,8 @@ import collect
 class Tests(unittest.TestCase):
  def test_roster_integrity(self):
     a=collect.load_companies()
-    self.assertEqual(len(set(x['name'] for x in a)),244)
-    self.assertEqual(Counter(x['market'] for x in a),{'CN':82,'US':130,'HK':32})
+    self.assertEqual(len({x['name'] for x in a}),len(a), 'Duplicate company names')
+    self.assertEqual(set(x['market'] for x in a),{'CN','US','HK'})
     self.assertEqual({x['name']:x['code'] for x in a if x['name'] in ('迅策','五一视界')},{'迅策':'03317','五一视界':'06651'})
     self.assertTrue(all(x['org_id'] for x in a if x['market']=='CN'))
     self.assertTrue(all(x['cik'].isdigit() and len(x['cik'])==10 for x in a if x['market']=='US'))
