@@ -1,7 +1,8 @@
 name: Update AI disclosures
 on:
   schedule:
-    - cron: '7 0 * * *' # 北京时间 08:07；可能延迟
+    - cron: '0 22 * * *' # UTC 前一日 22:00 = 北京时间 06:00
+    - cron: '30 23 * * *' # UTC 前一日 23:30 = 北京时间 07:30
   workflow_dispatch:
     inputs:
       days:
