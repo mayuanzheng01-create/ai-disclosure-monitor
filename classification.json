@@ -1,0 +1,100 @@
+[
+  {
+    "category": "股权变动",
+    "priority": "例行",
+    "forms": [
+      "144",
+      "3",
+      "4",
+      "5"
+    ],
+    "pattern": "Form\\s+[345]\\b|持股变动申报|持股變動申報"
+  },
+  {
+    "category": "股权变动",
+    "priority": "待核查",
+    "forms": [
+      "SC 13D",
+      "SC 13G",
+      "SCHEDULE 13D",
+      "SCHEDULE 13G"
+    ]
+  },
+  {
+    "category": "例行披露",
+    "priority": "例行",
+    "pattern": "翌日披露[报報]表|月[报報]表|月度[证券證券]+变动|[回]?[购購]股份[进進]展|股份回[购購][进進]展|股[东東]大[会會](通知|通告)|董事名[单單][与與]其角色|独立董事.*述职报告|獨立董事.*述職報告|股[東东]大[會会].*(通知|通告|代表委任表格)|股[東东][週周]年大[會会]|notice of (annual|extraordinary) general meeting|form of proxy"
+  },
+  {
+    "category": "财报与经营数据",
+    "priority": "重要",
+    "forms": [
+      "10-K",
+      "10-Q",
+      "20-F",
+      "40-F"
+    ],
+    "pattern": "财[报報]|財[报報]|年度[报報]告|中期[业業]绩|中期[業业]績|季度[报報]告|季度[业業]绩|季度[業业]績|半年[报報]|半年度报告|[业業][绩績](预告|預告|快[报報]|公告)|[经經][营營]数据|經營數據|earnings|financial results|quarterly results"
+  },
+  {
+    "category": "并购与资产交易",
+    "priority": "重要",
+    "forms": [
+      "F-4",
+      "S-4"
+    ],
+    "pattern": "收[购購]|并[购購]|併購|合并|合併|[资产資產]+(出售|重组|重組)|acqui[rs]|merger|divestiture"
+  },
+  {
+    "category": "订单与商业合作",
+    "priority": "重要",
+    "pattern": "重大[订单訂單]+|中[标標]|[订单訂單]+|商[业業]合作|重大合同|[战略戰略]+合作|[长長]期.*(协议|協議|合[约約])|customer agreement|supply agreement|contract award|partnership|purchase agreement"
+  },
+  {
+    "category": "监管与法律",
+    "priority": "重要",
+    "pattern": "立案|[调查調查]+通知|行政[处罚處罰]+|[诉讼訴訟]+|仲裁|退市|delisting|litigation|investigation|regulatory action|復牌指引|繼續暫停買賣|[停复復]牌|trading suspension|resumption guidance"
+  },
+  {
+    "category": "融资与资本运作",
+    "priority": "重要",
+    "forms": [
+      "424B3",
+      "424B5",
+      "F-1",
+      "F-3",
+      "S-1",
+      "S-3"
+    ],
+    "pattern": "融[资資]|定增|增[发發]|配[股售]|[债債]券|可[转轉][债債]|[贷款貸款]+|financing|credit facility|debt offering|equity offering|notes offering|prospectus|repurchase authorization"
+  },
+  {
+    "category": "投资与产能建设",
+    "priority": "重要",
+    "pattern": "投[资資]建[设設]|[扩擴][产產]|[产產]能|[资本資本]+开支|資本開支|新建.*(基地|中心)|capital expenditure|capacity expansion|data center expansion"
+  },
+  {
+    "category": "产品与战略",
+    "priority": "重要",
+    "pattern": "新[产品產品]+|新[业業][务務]|[战略戰略]+调整|[战略戰略]+調整|[商业商業]+模式|product launch|new business|restructuring"
+  },
+  {
+    "category": "人事与治理",
+    "priority": "待核查",
+    "pattern": "董事[长長]|首席[执執]行官|[总總][经經]理|CEO|CFO|chief executive|chief financial"
+  },
+  {
+    "category": "人事与治理",
+    "priority": "一般",
+    "forms": [
+      "DEF 14A",
+      "PRE 14A"
+    ],
+    "pattern": "董事|[监監]事|[高管]+变动|股[东東]大会|股東大會|股[权權]激[励勵]|director|officer appointment|proxy statement"
+  },
+  {
+    "category": "股权变动",
+    "priority": "待核查",
+    "pattern": "[股权股權]+变动|股權變動|[增减減]持|权益变动|權益變動|beneficial ownership"
+  }
+]
