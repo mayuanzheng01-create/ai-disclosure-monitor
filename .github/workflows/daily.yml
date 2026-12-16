@@ -1,0 +1,52 @@
+name: Update AI disclosures
+on:
+  schedule:
+    - cron: '7 0 * * *' # 北京时间 08:07；可能延迟
+  workflow_dispatch:
+    inputs:
+      days:
+        description: 回查天数（3 或 7）
+        type: choice
+        options: ['3', '7']
+        default: '7'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: disclosure-radar
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python collect.py --days "${DAYS:-3}"
+        shell: bash
+        env:
+          DAYS: ${{ inputs.days }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      - name: Verify initial publication prerequisites
+        run: |
+          python verify.py
+      - name: Save archive
+        run: |
+          git config user.name 'disclosure-radar[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add production/data.js production/archive.json
+          if ! git diff --cached --quiet; then git commit -m 'Update disclosures'; git push; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: production
+      - uses: actions/deploy-pages@v4
+        id: deployment
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
