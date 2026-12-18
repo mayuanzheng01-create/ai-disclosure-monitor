@@ -239,6 +239,74 @@
       "published": "2026-12-18T21:29:39.000Z"
     },
     {
+      "id": "US:UBER:0002111867-26-000016",
+      "market": "US",
+      "code": "UBER",
+      "name": "Uber",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · PRIMARY DOCUMENT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000211186726000016/0002111867-26-000016-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:36:50.000Z"
+    },
+    {
+      "id": "US:UBER:0002071761-26-000015",
+      "market": "US",
+      "code": "UBER",
+      "name": "Uber",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · PRIMARY DOCUMENT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000207176126000015/0002071761-26-000015-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:36:28.000Z"
+    },
+    {
+      "id": "US:UBER:0001626201-26-000026",
+      "market": "US",
+      "code": "UBER",
+      "name": "Uber",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · PRIMARY DOCUMENT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000162620126000026/0001626201-26-000026-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:35:44.000Z"
+    },
+    {
+      "id": "US:UBER:0001525321-26-000013",
+      "market": "US",
+      "code": "UBER",
+      "name": "Uber",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · PRIMARY DOCUMENT",
+      "url": "https://www.sec.gov/Archives/edgar/data/1543151/000152532126000013/0001525321-26-000013-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:35:19.000Z"
+    },
+    {
       "id": "US:TXN:0000097476-26-000182",
       "market": "US",
       "code": "TXN",
@@ -339,6 +407,23 @@
       "review": false,
       "routine": true,
       "published": "2026-12-18T21:03:00.000Z"
+    },
+    {
+      "id": "US:TEM:0001114357-26-000052",
+      "market": "US",
+      "code": "TEM",
+      "name": "Tempus AI",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1717115/000111435726000052/0001114357-26-000052-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:09:43.000Z"
     },
     {
       "id": "US:TEAM:0001666121-26-000043",
@@ -509,6 +594,23 @@
       "review": false,
       "routine": true,
       "published": "2026-12-18T21:06:29.000Z"
+    },
+    {
+      "id": "US:RDDT:0001663651-26-000028",
+      "market": "US",
+      "code": "RDDT",
+      "name": "Reddit",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000166365126000028/0001663651-26-000028-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:02:07.000Z"
     },
     {
       "id": "US:QCOM:0001958244-26-000820",
@@ -747,6 +849,23 @@
       "review": false,
       "routine": true,
       "published": "2026-12-18T21:01:59.000Z"
+    },
+    {
+      "id": "US:CIEN:0001123292-26-001711",
+      "market": "US",
+      "code": "CIEN",
+      "name": "Ciena",
+      "sector": "",
+      "date": "2026-12-18",
+      "title": "4 · STATEMENT OF CHANGES IN BENEFICIAL OWNERSHIP OF SECURITIES",
+      "url": "https://www.sec.gov/Archives/edgar/data/936395/000112329226001711/0001123292-26-001711-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-18T23:37:28.000Z"
     },
     {
       "id": "US:CEG:0001958244-26-000822",
@@ -19806,24 +19925,24 @@
         "state": "ok",
         "count": 56,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 5,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 83,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 130
       }
     },
@@ -19832,24 +19951,24 @@
         "state": "ok",
         "count": 22,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 8,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 98,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 130
       }
     },
@@ -19858,28 +19977,28 @@
         "state": "ok",
         "count": 31,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 18,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
-        "count": 47,
+        "count": 54,
         "errors": [],
-        "checked": "2026-12-19T06:25:52+08:00",
-        "last_success": "2026-12-19T06:25:52+08:00",
+        "checked": "2026-12-19T07:54:41+08:00",
+        "last_success": "2026-12-19T07:54:41+08:00",
         "companies": 130
       }
     }
   },
-  "updated": "2026-12-19T06:25:52+08:00",
-  "checked": "2026-12-19T06:25:52+08:00"
+  "updated": "2026-12-19T07:54:41+08:00",
+  "checked": "2026-12-19T07:54:41+08:00"
 }
