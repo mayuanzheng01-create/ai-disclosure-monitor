@@ -1,6 +1,40 @@
 {
   "records": [
     {
+      "id": "HK:09660:12466180",
+      "market": "HK",
+      "code": "09660",
+      "name": "地平线机器人",
+      "sector": "",
+      "date": "2026-12-27",
+      "title": "根據特別授權建議發行B類普通股及非上市認股權證；及自願禁售承諾",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700038_c.pdf",
+      "kind": "公告及通告 - [根據特定授權發行股份 / 發行權證 / 其他-雜項]",
+      "summary": "",
+      "category": "其他／待核查",
+      "priority": "一般",
+      "review": true,
+      "routine": false,
+      "published": "27/12/2026 18:13"
+    },
+    {
+      "id": "HK:09660:12466166",
+      "market": "HK",
+      "code": "09660",
+      "name": "地平线机器人",
+      "sector": "",
+      "date": "2026-12-27",
+      "title": "自願公告 訂立戰略合作框架協議",
+      "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1227/2026122700022_c.pdf",
+      "kind": "公告及通告 - [其他-業務發展最新情況]",
+      "summary": "",
+      "category": "订单与商业合作",
+      "priority": "重要",
+      "review": false,
+      "routine": false,
+      "published": "27/12/2026 18:08"
+    },
+    {
       "id": "CN:688836:1225747287",
       "market": "CN",
       "code": "688836",
@@ -25191,24 +25225,24 @@
         "state": "ok",
         "count": 17,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 130
       }
     },
@@ -25217,28 +25251,54 @@
         "state": "ok",
         "count": 8,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-27T07:54:47+08:00",
-        "last_success": "2026-12-27T07:54:47+08:00",
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
+        "companies": 130
+      }
+    },
+    "2026-12-27": {
+      "CN": {
+        "state": "ok",
+        "count": 0,
+        "errors": [],
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
+        "companies": 84
+      },
+      "HK": {
+        "state": "ok",
+        "count": 2,
+        "errors": [],
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
+        "companies": 35
+      },
+      "US": {
+        "state": "ok",
+        "count": 0,
+        "errors": [],
+        "checked": "2026-12-28T06:27:23+08:00",
+        "last_success": "2026-12-28T06:27:23+08:00",
         "companies": 130
       }
     }
   },
-  "updated": "2026-12-27T07:54:47+08:00",
-  "checked": "2026-12-27T07:54:47+08:00"
+  "updated": "2026-12-28T06:27:23+08:00",
+  "checked": "2026-12-28T06:27:23+08:00"
 }
