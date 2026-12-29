@@ -137,6 +137,57 @@
       "published": "2026-12-28T22:10:20.000Z"
     },
     {
+      "id": "US:SNOW:0002127025-26-000011",
+      "market": "US",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "sector": "",
+      "date": "2026-12-28",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000212702526000011/0002127025-26-000011-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-28T23:10:53.000Z"
+    },
+    {
+      "id": "US:SNOW:0002038740-26-000015",
+      "market": "US",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "sector": "",
+      "date": "2026-12-28",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000203874026000015/0002038740-26-000015-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-28T23:11:12.000Z"
+    },
+    {
+      "id": "US:SNOW:0002012024-26-000013",
+      "market": "US",
+      "code": "SNOW",
+      "name": "Snowflake",
+      "sector": "",
+      "date": "2026-12-28",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1640147/000201202426000013/0002012024-26-000013-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-28T23:11:31.000Z"
+    },
+    {
       "id": "US:SNOW:0001959173-26-008985",
       "market": "US",
       "code": "SNOW",
@@ -169,6 +220,23 @@
       "review": true,
       "routine": false,
       "published": "2026-12-24T00:22:17.000Z"
+    },
+    {
+      "id": "US:RDDT:0001827011-26-000049",
+      "market": "US",
+      "code": "RDDT",
+      "name": "Reddit",
+      "sector": "",
+      "date": "2026-12-28",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1713445/000182701126000049/0001827011-26-000049-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-28T23:00:34.000Z"
     },
     {
       "id": "US:PONY:0001973379-26-000410",
@@ -339,6 +407,23 @@
       "review": false,
       "routine": true,
       "published": "2026-12-28T13:55:26.000Z"
+    },
+    {
+      "id": "US:INTU:0001628280-26-081334",
+      "market": "US",
+      "code": "INTU",
+      "name": "Intuit",
+      "sector": "",
+      "date": "2026-12-28",
+      "title": "4 · FORM 4",
+      "url": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/0001628280-26-081334-index.htm",
+      "kind": "4",
+      "summary": "",
+      "category": "股权变动",
+      "priority": "例行",
+      "review": false,
+      "routine": true,
+      "published": "2026-12-28T23:31:13.000Z"
     },
     {
       "id": "US:HPE:0001584883-26-000018",
@@ -26033,24 +26118,24 @@
         "state": "ok",
         "count": 8,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 130
       }
     },
@@ -26059,24 +26144,24 @@
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 2,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
         "count": 0,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 130
       }
     },
@@ -26085,28 +26170,28 @@
         "state": "ok",
         "count": 10,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 84
       },
       "HK": {
         "state": "ok",
         "count": 11,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 35
       },
       "US": {
         "state": "ok",
-        "count": 25,
+        "count": 30,
         "errors": [],
-        "checked": "2026-12-29T06:31:51+08:00",
-        "last_success": "2026-12-29T06:31:51+08:00",
+        "checked": "2026-12-29T08:00:03+08:00",
+        "last_success": "2026-12-29T08:00:03+08:00",
         "companies": 130
       }
     }
   },
-  "updated": "2026-12-29T06:31:51+08:00",
-  "checked": "2026-12-29T06:31:51+08:00"
+  "updated": "2026-12-29T08:00:03+08:00",
+  "checked": "2026-12-29T08:00:03+08:00"
 }
